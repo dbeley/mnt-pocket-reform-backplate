@@ -50,9 +50,12 @@ attachments to the machined item.
 | Description | `Office Appliance and Accessories >> Computer Enclosure` |
 | Inspection | standard, no report |
 
-I personally paid 14,15€ for the piece (without sandblasting i forgot to select it in the form) with a first user coupon (order dates from early november 2026, delivery in France).
+I personally paid 14,15€ for the piece with a first user coupon (order dates from early november 2026, delivery in France).
 
 ## Photos
+
+:warning: The finish has some machinery marks as seen in the pictures, that's because i forgot to select the sandblasting process in the manufacturing form.
+I can live with this as the current backplate is already quite good so I don't plan on ordering a new one (I will update the pictures if I ever order another backplate).
 
 ![The finished aluminium backplate](images/01-aluminium-plate.jpg)
 
