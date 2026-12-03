@@ -52,6 +52,20 @@ attachments to the machined item.
 
 I personally paid 14,15€ for the piece (without sandblasting i forgot to select it in the form) with a first user coupon (order dates from early november 2026, delivery in France).
 
+## Photos
+
+![The finished aluminium backplate](images/01-aluminium-plate.jpg)
+
+![Aluminium plate next to the machine](images/02-side-by-side.jpg)
+
+![Both plates, seen flat](images/03-stock-vs-aluminium.jpg)
+
+![Engraved MNT logo close-up](images/04-engraving-closeup.jpg)
+
+![The plate fitted to the machine](images/05-fitted.jpg)
+
+![Corner screw and countersink](images/06-corner-countersink.jpg)
+
 ## Credits
 
 | Source | What it contributed | Licence |
